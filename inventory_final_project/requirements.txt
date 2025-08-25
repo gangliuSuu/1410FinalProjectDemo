@@ -1,0 +1,1 @@
+# Standard library only (Tkinter, csv, json). No third-party deps.
